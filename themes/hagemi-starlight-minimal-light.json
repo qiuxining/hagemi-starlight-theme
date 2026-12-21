@@ -1,0 +1,57 @@
+{
+  "id": "hagemi-starlight-minimal-light",
+  "label": "Hagemi Starlight (Minimal)",
+  "mode": "light",
+  "seeds": {
+    "background": "#f7f6fb",
+    "foreground": "#221d3a",
+    "primary": "#6d4aff",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#b83276",
+    "sidebar": "#efecfa",
+    "card": "#ffffff",
+    "homeGlow": "#8b6df724",
+    "border": "#6d4aff1c",
+    "cardBorder": "#6d4aff26",
+    "link": "#2563eb",
+    "success": "#0f766e",
+    "warning": "#b45309",
+    "error": "#be123c",
+    "sidebarStrong": "#e4dff7",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#6d4aff3d",
+    "cardBorderStrong": "#6d4aff4d"
+  },
+  "syntax": {
+    "comment": "#6d688a",
+    "punctuation": "#5e597a",
+    "property": "#0369a1",
+    "deleted": "#be123c",
+    "inserted": "#0f766e",
+    "tag": "#db2777",
+    "constant": "#c2410c",
+    "number": "#b45309",
+    "string": "#0f766e",
+    "attrName": "#b45309",
+    "builtin": "#4338ca",
+    "operator": "#9333ea",
+    "variable": "#221d3a",
+    "attrValue": "#0f766e",
+    "keyword": "#6d28d9",
+    "function": "#1d4ed8",
+    "className": "#be185d",
+    "regex": "#c2410c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.webp",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}

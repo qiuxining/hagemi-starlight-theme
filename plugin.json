@@ -1,0 +1,13 @@
+{
+  "name": "hagemi-starlight-theme",
+  "displayName": "Hagemi Starlight Theme",
+  "description": "Paired Dark & Light Japanese anime watercolor starlight theme for Antigravity with soft fading side edges, a clean readable center, animated chibi Hagemi, and a miniature orbiting pastel 4-point starlet above the composer (plus a Minimal no-character preset).",
+  "version": "2.3.0",
+  "author": {
+    "name": "qiuxining",
+    "url": "https://github.com/qiuxining"
+  },
+  "homepage": "https://github.com/qiuxining/hagemi-starlight-theme",
+  "repository": "https://github.com/qiuxining/hagemi-starlight-theme",
+  "logo": "assets/logo.svg"
+}
