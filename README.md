@@ -8,6 +8,10 @@ A paired **Dark & Light** Japanese anime watercolor starlight UI theme plugin fo
 
 **English** · [简体中文](README.zh-CN.md)
 
+<br>
+
+<img src="docs/preview-demo.webp" width="760" alt="Hagemi Starlight Theme live demo (Light & Dark mode)">
+
 </div>
 
 ---

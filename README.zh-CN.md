@@ -8,6 +8,10 @@
 
 [English](README.md) · **简体中文**
 
+<br>
+
+<img src="docs/preview-demo.webp" width="760" alt="Hagemi Starlight Theme 深浅双色实机动态演示">
+
 </div>
 
 ---

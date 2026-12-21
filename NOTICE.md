@@ -5,7 +5,7 @@
 | Component | Files | License |
 | --- | --- | --- |
 | Theme palettes, plugin config, SVG/CSS animation layout, logo, & original watercolor backgrounds | `plugin.json`, `themes/`, `assets/logo.svg`, `assets/home-dark.webp`, `assets/home-light.webp`, `assets/chat-dark.webp`, `assets/chat-light.webp` | [MIT](LICENSE) |
-| Adapted Hagemi character sprites (embedded frames) | Embedded inside `assets/chat-column-dark.svg` and `assets/chat-column-light.svg` | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Adapted Hagemi character sprites (embedded frames & demo preview) | Embedded inside `assets/chat-column-dark.svg`, `assets/chat-column-light.svg`, and `docs/preview-demo.webp` | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 
 The character art license is **Non-Commercial** and **Share-Alike**:
 
